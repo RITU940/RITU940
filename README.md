@@ -3,6 +3,7 @@
   <br><br>
   <samp>electronics & telecommunication @ Jadavpur University · research · open source · occasional soldering disasters</samp>
   <br><br>
+  <a href="https://ritu-little-world.vercel.app/">portfolio</a> &nbsp;·&nbsp;
   <a href="https://github.com/RITU940?tab=repositories">my repositories</a> &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+author%3ARITU940&type=pullrequests">my pull requests</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ritu94/">linkedin</a> &nbsp;·&nbsp;
