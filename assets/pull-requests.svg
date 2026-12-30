@@ -30,10 +30,10 @@
 <rect x="812.0" y="144.79" width="18" height="127.21" fill="#687e62"/>
 <rect x="838.0" y="213.29" width="18" height="58.71" fill="#c78360"/>
 <text x="834.0" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b7468" font-weight="500" text-anchor="middle">nov</text>
-<rect x="885.0" y="174.14" width="18" height="97.86" fill="#687e62"/>
+<rect x="885.0" y="154.57" width="18" height="117.43" fill="#687e62"/>
 <rect x="911.0" y="183.93" width="18" height="88.07" fill="#c78360"/>
 <text x="907.0" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b7468" font-weight="500" text-anchor="middle">dec</text>
-<text x="685" y="55" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#687e62" font-weight="700" text-anchor="start">24 opened</text>
+<text x="685" y="55" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#687e62" font-weight="700" text-anchor="start">26 opened</text>
 <text x="838" y="55" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#c78360" font-weight="700" text-anchor="start">16 merged</text>
 <text x="687" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6b7468" font-weight="500" text-anchor="start">7 repositories</text>
 <text x="945" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#6b7468" font-weight="400" text-anchor="end">current through Dec 2026</text>
